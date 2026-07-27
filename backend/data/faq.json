@@ -1,0 +1,22 @@
+[
+    {
+        "question": "How do I upload a PDF?",
+        "answer": "Click Upload PDF, choose your PDF and press Upload."
+    },
+    {
+        "question": "Which AI models are supported?",
+        "answer": "Gemini, OpenAI and Ollama."
+    },
+    {
+        "question": "How do citations work?",
+        "answer": "The assistant returns the page and chunk from which the answer was retrieved."
+    },
+    {
+        "question": "Can I upload multiple PDFs?",
+        "answer": "Yes. Every PDF receives its own FAISS index."
+    },
+    {
+        "question": "Which file types are supported?",
+        "answer": "Currently only PDF files."
+    }
+]

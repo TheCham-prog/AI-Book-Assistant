@@ -1,0 +1,157 @@
+/* ======================================
+   Toast Notification
+====================================== */
+
+#toast{
+
+    position:fixed;
+
+    top:25px;
+
+    right:25px;
+
+    min-width:280px;
+
+    max-width:420px;
+
+    padding:15px 20px;
+
+    border-radius:10px;
+
+    color:white;
+
+    font-size:15px;
+
+    font-weight:500;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.25);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transform:translateX(120%);
+
+    transition:.4s ease;
+
+    z-index:99999;
+
+}
+
+#toast.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+    transform:translateX(0);
+
+}
+
+/* Success */
+
+.toast-success{
+
+    background:#16a34a;
+
+}
+
+/* Error */
+
+.toast-error{
+
+    background:#dc2626;
+
+}
+
+/* Warning */
+
+.toast-warning{
+
+    background:#d97706;
+
+}
+
+/* Info */
+
+.toast-info{
+
+    background:#2563eb;
+
+}
+
+.toast-icon{
+
+    font-size:22px;
+
+}
+
+.toast-message{
+
+    flex:1;
+
+    line-height:1.4;
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    #toast{
+
+        left:20px;
+
+        right:20px;
+
+        top:20px;
+
+        max-width:none;
+
+        min-width:auto;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+.container{
+
+width:95%;
+
+}
+
+.card{
+
+margin:10px;
+
+}
+
+button{
+
+width:100%;
+
+margin-top:10px;
+
+}
+
+input{
+
+width:100%;
+
+}
+
+img{
+
+max-width:100%;
+
+}
+
+}

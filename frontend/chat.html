@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Chat with AI | AI Book Assistant</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/chat.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/loading.css">
+    <link rel="stylesheet" href="css/toast.css">
+
+</head>
+
+<body>
+ 
+<div id="navbar"></div>
+
+<div class="container">
+
+    <h1>📚 AI Book Assistant</h1>
+
+    <h2>Chat with AI</h2>
+
+    <br>
+
+    <textarea
+        id="question"
+        rows="5"
+        placeholder="Ask anything about your uploaded books...">
+    </textarea>
+
+    <br><br>
+
+    <button onclick="askQuestion()">
+
+        🤖 Ask AI
+
+    </button>
+
+    <br><br>
+
+    <div id="loading"
+         style="display:none;">
+
+        AI is thinking...
+
+    </div>
+
+    <br>
+
+    <div
+        id="answer"
+        style="
+            min-height:250px;
+            border:1px solid #ddd;
+            padding:20px;
+            border-radius:10px;
+            background:white;
+            white-space:pre-wrap;
+            overflow-y:auto;
+            max-height:500px;
+        ">
+
+        AI response will appear here...
+
+    </div>
+
+    <br><br>
+
+    <button
+        onclick="window.location.href='dashboard.html'">
+
+        ← Back to Dashboard
+
+    </button>
+
+</div>
+
+<script src="js/chat.js"></script>
+<script src="js/loading.js"></script>
+<script src="js/toast.js"></script>
+
+</body>
+
+</html>

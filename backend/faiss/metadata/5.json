@@ -1,0 +1,74 @@
+[
+    {
+        "pdf_id": 5,
+        "chunk_number": 1,
+        "page_number": 1,
+        "text": "RAG Overview Retrieval-Augmented Generation (RAG) combines a language model with external knowledge. Documents are parsed, chunked, embedded and stored in a vector index. At query time, relevant chunks are retrieved and supplied as context to improve accuracy and reduce hallucinations. Retrieval-Augmented Generation (RAG) combines a language model with external knowledge. Documents are parsed, chunked, embedded and stored in a vector index. At query time, relevant chunks are retrieved and supplied as context to improve accuracy and reduce hallucinations. Retrieval-Augmented Generation (RAG) combines a language model with external knowledge. Documents are parsed, chunked, embedded and stored in a vector index. At query time, relevant chunks are retrieved and supplied as context to improve accuracy and reduce hallucinations. Retrieval-Augmented Generation (RAG) combines a language model with external knowledge. Documents are parsed, chunked, embedded and stored in a vector index. At quer"
+    },
+    {
+        "pdf_id": 5,
+        "chunk_number": 2,
+        "page_number": 1,
+        "text": "ccuracy and reduce hallucinations. Retrieval-Augmented Generation (RAG) combines a language model with external knowledge. Documents are parsed, chunked, embedded and stored in a vector index. At query time, relevant chunks are retrieved and supplied as context to improve accuracy and reduce hallucinations. Retrieval-Augmented Generation (RAG) combines a language model with external knowledge. Documents are parsed, chunked, embedded and stored in a vector index. At query time, relevant chunks are retrieved and supplied as context to improve accuracy and reduce hallucinations. Retrieval-Augmented Generation (RAG) combines a language model with external knowledge. Documents are parsed, chunked, embedded and stored in a vector index. At query time, relevant chunks are retrieved and supplied as context to improve accuracy and reduce hallucinations. Retrieval-Augmented Generation (RAG) combines a language model with external knowledge. Documents are parsed, chunked, embedded and stored in a"
+    },
+    {
+        "pdf_id": 5,
+        "chunk_number": 3,
+        "page_number": 1,
+        "text": "s context to improve accuracy and reduce hallucinations. Retrieval-Augmented Generation (RAG) combines a language model with external knowledge. Documents are parsed, chunked, embedded and stored in a vector index. At query time, relevant chunks are retrieved and supplied as context to improve accuracy and reduce hallucinations. Retrieval-Augmented Generation (RAG) combines a language model with external knowledge. Documents are parsed, chunked, embedded and stored in a vector index. At query time, relevant chunks are retrieved and supplied as context to improve accuracy and reduce hallucinations. "
+    },
+    {
+        "pdf_id": 5,
+        "chunk_number": 4,
+        "page_number": 2,
+        "text": "Text Chunking Chunking splits long documents into smaller passages. Good chunks preserve meaning while fitting embedding model limits. Overlap between chunks helps maintain context across boundaries. Chunking splits long documents into smaller passages. Good chunks preserve meaning while fitting embedding model limits. Overlap between chunks helps maintain context across boundaries. Chunking splits long documents into smaller passages. Good chunks preserve meaning while fitting embedding model limits. Overlap between chunks helps maintain context across boundaries. Chunking splits long documents into smaller passages. Good chunks preserve meaning while fitting embedding model limits. Overlap between chunks helps maintain context across boundaries. Chunking splits long documents into smaller passages. Good chunks preserve meaning while fitting embedding model limits. Overlap between chunks helps maintain context across boundaries. Chunking splits long documents into smaller passages. Go"
+    },
+    {
+        "pdf_id": 5,
+        "chunk_number": 5,
+        "page_number": 2,
+        "text": "r passages. Good chunks preserve meaning while fitting embedding model limits. Overlap between chunks helps maintain context across boundaries. Chunking splits long documents into smaller passages. Good chunks preserve meaning while fitting embedding model limits. Overlap between chunks helps maintain context across boundaries. Chunking splits long documents into smaller passages. Good chunks preserve meaning while fitting embedding model limits. Overlap between chunks helps maintain context across boundaries. Chunking splits long documents into smaller passages. Good chunks preserve meaning while fitting embedding model limits. Overlap between chunks helps maintain context across boundaries. "
+    },
+    {
+        "pdf_id": 5,
+        "chunk_number": 6,
+        "page_number": 3,
+        "text": "Sentence Transformers Sentence Transformers convert text into dense vectors. Similar meanings produce nearby vectors in embedding space. Popular models include all-MiniLM-L6-v2 for fast retrieval tasks. Sentence Transformers convert text into dense vectors. Similar meanings produce nearby vectors in embedding space. Popular models include all-MiniLM-L6-v2 for fast retrieval tasks. Sentence Transformers convert text into dense vectors. Similar meanings produce nearby vectors in embedding space. Popular models include all-MiniLM-L6-v2 for fast retrieval tasks. Sentence Transformers convert text into dense vectors. Similar meanings produce nearby vectors in embedding space. Popular models include all-MiniLM-L6-v2 for fast retrieval tasks. Sentence Transformers convert text into dense vectors. Similar meanings produce nearby vectors in embedding space. Popular models include all-MiniLM-L6-v2 for fast retrieval tasks. Sentence Transformers convert text into dense vectors. Similar meanings p"
+    },
+    {
+        "pdf_id": 5,
+        "chunk_number": 7,
+        "page_number": 3,
+        "text": " Similar meanings produce nearby vectors in embedding space. Popular models include all-MiniLM-L6-v2 for fast retrieval tasks. Sentence Transformers convert text into dense vectors. Similar meanings produce nearby vectors in embedding space. Popular models include all-MiniLM-L6-v2 for fast retrieval tasks. Sentence Transformers convert text into dense vectors. Similar meanings produce nearby vectors in embedding space. Popular models include all-MiniLM-L6-v2 for fast retrieval tasks. Sentence Transformers convert text into dense vectors. Similar meanings produce nearby vectors in embedding space. Popular models include all-MiniLM-L6-v2 for fast retrieval tasks. "
+    },
+    {
+        "pdf_id": 5,
+        "chunk_number": 8,
+        "page_number": 4,
+        "text": "FAISS Index FAISS is a library for efficient similarity search over vector embeddings. After embeddings are indexed, nearest-neighbor search returns the most relevant chunks for a user query. FAISS is a library for efficient similarity search over vector embeddings. After embeddings are indexed, nearest-neighbor search returns the most relevant chunks for a user query. FAISS is a library for efficient similarity search over vector embeddings. After embeddings are indexed, nearest-neighbor search returns the most relevant chunks for a user query. FAISS is a library for efficient similarity search over vector embeddings. After embeddings are indexed, nearest-neighbor search returns the most relevant chunks for a user query. FAISS is a library for efficient similarity search over vector embeddings. After embeddings are indexed, nearest-neighbor search returns the most relevant chunks for a user query. FAISS is a library for efficient similarity search over vector embeddings. After embeddi"
+    },
+    {
+        "pdf_id": 5,
+        "chunk_number": 9,
+        "page_number": 4,
+        "text": "dings. After embeddings are indexed, nearest-neighbor search returns the most relevant chunks for a user query. FAISS is a library for efficient similarity search over vector embeddings. After embeddings are indexed, nearest-neighbor search returns the most relevant chunks for a user query. FAISS is a library for efficient similarity search over vector embeddings. After embeddings are indexed, nearest-neighbor search returns the most relevant chunks for a user query. FAISS is a library for efficient similarity search over vector embeddings. After embeddings are indexed, nearest-neighbor search returns the most relevant chunks for a user query. "
+    },
+    {
+        "pdf_id": 5,
+        "chunk_number": 10,
+        "page_number": 5,
+        "text": "End-to-End Workflow In an AI Book Assistant: upload PDF, extract text, create chunks, generate embeddings, build a FAISS index, retrieve top-k chunks, send them with the user's question to an LLM, and return a grounded answer. Evaluate retrieval quality and update the index when documents change. In an AI Book Assistant: upload PDF, extract text, create chunks, generate embeddings, build a FAISS index, retrieve top-k chunks, send them with the user's question to an LLM, and return a grounded answer. Evaluate retrieval quality and update the index when documents change. In an AI Book Assistant: upload PDF, extract text, create chunks, generate embeddings, build a FAISS index, retrieve top-k chunks, send them with the user's question to an LLM, and return a grounded answer. Evaluate retrieval quality and update the index when documents change. In an AI Book Assistant: upload PDF, extract text, create chunks, generate embeddings, build a FAISS index, retrieve top-k chunks, send them with "
+    },
+    {
+        "pdf_id": 5,
+        "chunk_number": 11,
+        "page_number": 5,
+        "text": "l quality and update the index when documents change. In an AI Book Assistant: upload PDF, extract text, create chunks, generate embeddings, build a FAISS index, retrieve top-k chunks, send them with the user's question to an LLM, and return a grounded answer. Evaluate retrieval quality and update the index when documents change. In an AI Book Assistant: upload PDF, extract text, create chunks, generate embeddings, build a FAISS index, retrieve top-k chunks, send them with the user's question to an LLM, and return a grounded answer. Evaluate retrieval quality and update the index when documents change. In an AI Book Assistant: upload PDF, extract text, create chunks, generate embeddings, build a FAISS index, retrieve top-k chunks, send them with the user's question to an LLM, and return a grounded answer. Evaluate retrieval quality and update the index when documents change. In an AI Book Assistant: upload PDF, extract text, create chunks, generate embeddings, build a FAISS index, retr"
+    },
+    {
+        "pdf_id": 5,
+        "chunk_number": 12,
+        "page_number": 5,
+        "text": "grounded answer. Evaluate retrieval quality and update the index when documents change. In an AI Book Assistant: upload PDF, extract text, create chunks, generate embeddings, build a FAISS index, retrieve top-k chunks, send them with the user's question to an LLM, and return a grounded answer. Evaluate retrieval quality and update the index when documents change. In an AI Book Assistant: upload PDF, extract text, create chunks, generate embeddings, build a FAISS index, retrieve top-k chunks, send them with the user's question to an LLM, and return a grounded answer. Evaluate retrieval quality and update the index when documents change. "
+    }
+]

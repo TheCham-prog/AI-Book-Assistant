@@ -1,0 +1,105 @@
+#chatResponse{
+
+    margin-top:20px;
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    min-height:200px;
+
+    line-height:1.7;
+
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+
+}
+
+#question{
+
+    min-height:120px;
+
+}
+
+.chat-answer{
+
+    background:#ffffff;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+
+}
+
+.chat-answer h2{
+
+    color:#2563eb;
+
+    margin-top:0;
+
+}
+
+.citation-card{
+
+    margin-top:12px;
+
+    padding:12px;
+
+    border-left:5px solid #2563eb;
+
+    background:#f9fafb;
+
+    border-radius:6px;
+
+}
+
+.error-box{
+
+    background:#fee2e2;
+
+    color:#b91c1c;
+
+    padding:15px;
+
+    border-radius:8px;
+
+}
+
+@media(max-width:768px){
+
+.container{
+
+width:95%;
+
+}
+
+.card{
+
+margin:10px;
+
+}
+
+button{
+
+width:100%;
+
+margin-top:10px;
+
+}
+
+input{
+
+width:100%;
+
+}
+
+img{
+
+max-width:100%;
+
+}
+
+}

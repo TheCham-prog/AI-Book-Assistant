@@ -1,0 +1,65 @@
+#profileImage{
+
+    width:150px;
+
+    height:150px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:3px solid #4285F4;
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+td{
+
+    padding:12px;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+@media(max-width:768px){
+
+.container{
+
+width:95%;
+
+}
+
+.card{
+
+margin:10px;
+
+}
+
+button{
+
+width:100%;
+
+margin-top:10px;
+
+}
+
+input{
+
+width:100%;
+
+}
+
+img{
+
+max-width:100%;
+
+}
+
+}

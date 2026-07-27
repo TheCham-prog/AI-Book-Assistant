@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PDF Viewer | AI Book Assistant</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/navbar.css">
+<link rel="stylesheet" href="css/loading.css">
+<link rel="stylesheet" href="css/toast.css">
+
+<style>
+
+body{
+    margin:0;
+    background:#f5f5f5;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+/* ---------- Viewer ---------- */
+
+.viewer-container{
+
+    width:95%;
+    margin:20px auto;
+
+    background:white;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+}
+
+/* ---------- Toolbar ---------- */
+
+.toolbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 25px;
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+.toolbar h2{
+
+    margin:0;
+
+    font-size:22px;
+
+}
+
+.toolbar button{
+
+    margin-left:10px;
+
+    padding:10px 20px;
+
+    border:none;
+
+    border-radius:6px;
+
+    background:white;
+
+    color:#2563eb;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+}
+
+.toolbar button:hover{
+
+    background:#f3f3f3;
+
+}
+
+iframe{
+
+    width:100%;
+
+    height:88vh;
+
+    border:none;
+
+}
+
+#loading{
+
+    padding:30px;
+
+    text-align:center;
+
+    font-size:20px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div id="navbar"></div>
+
+<!-- Spinner -->
+<div id="spinner" class="spinner-container" style="display:none;">
+
+    <div class="spinner"></div>
+
+    <p>Loading PDF...</p>
+
+</div>
+
+<div class="viewer-container">
+
+<div class="toolbar">
+
+<h2 id="pdfTitle">
+
+Loading PDF...
+
+</h2>
+
+<div>
+
+<button onclick="downloadPDF()">
+
+⬇ Download
+
+</button>
+
+<button onclick="goDashboard()">
+
+🏠 Dashboard
+
+</button>
+
+</div>
+
+</div>
+
+<div id="loading">
+
+Loading PDF...
+
+</div>
+
+<iframe
+id="viewer"
+style="display:none;">
+</iframe>
+
+</div>
+
+<!-- Load Navbar -->
+
+<script>
+
+fetch("components/navbar.html")
+
+.then(res=>res.text())
+
+.then(html=>{
+
+document.getElementById("navbar").innerHTML=html;
+
+});
+
+</script>
+
+<script src="js/loading.js"></script>
+
+<script>
+
+const API="http://127.0.0.1:5000";
+
+const params=new URLSearchParams(window.location.search);
+
+const pdfId=params.get("id");
+
+const file=params.get("file");
+
+const viewer=document.getElementById("viewer");
+
+const loading=document.getElementById("loading");
+
+const title=document.getElementById("pdfTitle");
+
+
+// -----------------------------
+// Load PDF
+// -----------------------------
+
+async function loadPDF(){
+
+    if(!file){
+
+        loading.innerHTML="❌ No PDF Selected.";
+
+        return;
+
+    }
+
+    showSpinner();
+
+    title.innerHTML=file;
+
+    viewer.src=API+"/uploads/"+encodeURIComponent(file);
+
+    viewer.onload=function(){
+
+        hideSpinner();
+
+        loading.style.display="none";
+
+        viewer.style.display="block";
+
+    }
+
+}
+
+loadPDF();
+
+
+// -----------------------------
+// Download
+// -----------------------------
+
+function downloadPDF(){
+
+    if(pdfId){
+
+        window.open(
+
+            API+"/download/"+pdfId,
+
+            "_blank"
+
+        );
+
+    }
+
+}
+
+
+// -----------------------------
+// Dashboard
+// -----------------------------
+
+function goDashboard(){
+
+    window.location.href="dashboard.html";
+
+}
+
+
+// -----------------------------
+// Save Reading Progress
+// -----------------------------
+
+async function saveProgress(page){
+
+    if(!pdfId)return;
+
+    const totalPages=
+
+        Number(
+
+            localStorage.getItem("uploaded_pdf_pages")
+
+        );
+
+    await fetch(
+
+        API+"/reading-progress",
+
+        {
+
+            method:"POST",
+
+            headers:{
+
+                "Content-Type":"application/json"
+
+            },
+
+            body:JSON.stringify({
+
+                pdf_id:Number(pdfId),
+
+                current_page:page,
+
+                total_pages:totalPages
+
+            })
+
+        }
+
+    );
+
+}
+
+
+// Example
+
+window.addEventListener(
+
+"beforeunload",
+
+function(){
+
+    saveProgress(1);
+
+}
+
+);
+
+</script>
+<script src="js/toast.js"></script>
+<script src="js/loading.js"></script>
+
+</body>
+
+</html>

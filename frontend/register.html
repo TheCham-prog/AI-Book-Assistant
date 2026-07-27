@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Register | AI Book Assistant</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/loading.css">
+    <link rel="stylesheet" href="css/toast.css">
+
+</head>
+
+<body>
+
+<div id="navbar"></div>
+
+<div class="container">
+
+    <h1>📚 AI Book Assistant</h1>
+
+    <h2>Create Account</h2>
+
+    <br>
+
+    <input
+        type="text"
+        id="name"
+        placeholder="Full Name">
+
+    <input
+        type="email"
+        id="email"
+        placeholder="Email Address">
+
+    <input
+        type="password"
+        id="password"
+        placeholder="Password">
+
+    <input
+        type="password"
+        id="confirmPassword"
+        placeholder="Confirm Password">
+
+    <button onclick="register()">
+        Register
+    </button>
+
+    <button onclick="clearForm()">
+        Clear
+    </button>
+
+    <br><br>
+
+    <p id="message"></p>
+
+    <hr>
+
+    <p>
+
+        Already have an account?
+
+        <a href="login.html">
+            Login Here
+        </a>
+
+    </p>
+
+</div>
+
+<script src="js/register.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/loading.js"></script>
+<script src="js/toast.js"></script>
+
+</body>
+
+</html>

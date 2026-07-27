@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Settings | AI Book Assistant</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/settings.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/loading.css">
+    <link rel="stylesheet" href="css/toast.css">
+
+
+</head>
+
+<body>
+
+<div id="navbar"></div>
+<div class="container">
+
+    <h1>⚙️ Settings</h1>
+
+    <hr><br>
+
+    <h3>Theme</h3>
+
+    <select id="theme">
+
+        <option value="light">Light</option>
+
+        <option value="dark">Dark</option>
+
+    </select>
+
+    <br><br>
+
+    <h3>Font Size</h3>
+
+    <select id="fontSize">
+
+        <option value="14px">Small</option>
+
+        <option value="16px">Medium</option>
+
+        <option value="18px">Large</option>
+
+        <option value="20px">Extra Large</option>
+
+    </select>
+
+    <br><br>
+
+    <h3>AI Provider</h3>
+
+    <select id="provider">
+
+        <option value="Gemini">Gemini</option>
+
+        <option value="Ollama">Ollama</option>
+
+        <option value="Hugging Face">Hugging Face</option>
+
+        <option value="Auto">Auto</option>
+
+    </select>
+
+    <br><br>
+
+    <h3>Notifications</h3>
+
+    <label>
+
+        <input
+            type="checkbox"
+            id="notifications">
+
+        Enable Notifications
+
+    </label>
+
+    <br><br>
+
+    <button onclick="saveSettings()">
+
+        💾 Save Settings
+
+    </button>
+
+    <button onclick="resetSettings()">
+
+        🔄 Reset
+
+    </button>
+
+    <br><br>
+
+    <div id="message"></div>
+
+    <br>
+
+    <button
+        onclick="window.location.href='dashboard.html'">
+
+        ← Back to Dashboard
+
+    </button>
+
+</div>
+
+<script src="js/settings.js"></script>
+<script src="js/loading.js"></script>
+<script src="js/toast.js"></script>
+
+</body>
+
+</html>

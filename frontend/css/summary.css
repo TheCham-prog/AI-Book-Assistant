@@ -1,0 +1,87 @@
+#summary{
+
+    margin-top:25px;
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    box-shadow:0 3px 8px rgba(0,0,0,.1);
+
+    white-space:pre-wrap;
+
+    line-height:1.7;
+
+    min-height:250px;
+
+}
+
+.summary-content{
+
+    white-space:pre-wrap;
+
+    line-height:1.8;
+
+    font-size:16px;
+
+    color:#333;
+
+}
+
+.summary-content h1,
+.summary-content h2,
+.summary-content h3{
+
+    color:#2563eb;
+
+}
+
+.summary-content ul{
+
+    padding-left:25px;
+
+}
+
+.summary-content p{
+
+    margin-bottom:15px;
+
+}
+
+@media(max-width:768px){
+
+.container{
+
+width:95%;
+
+}
+
+.card{
+
+margin:10px;
+
+}
+
+button{
+
+width:100%;
+
+margin-top:10px;
+
+}
+
+input{
+
+width:100%;
+
+}
+
+img{
+
+max-width:100%;
+
+}
+
+}

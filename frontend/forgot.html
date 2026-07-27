@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Forgot Password | AI Book Assistant</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/loading.css">
+    <link rel="stylesheet" href="css/toast.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div id="navbar"></div>
+
+    <!-- Loading Spinner -->
+    <div id="spinner" class="spinner-container" style="display:none;">
+        <div class="spinner"></div>
+        <p>Please wait...</p>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <h1>🔒 Forgot Password</h1>
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter Email">
+
+        <input
+            type="password"
+            id="password"
+            placeholder="New Password">
+
+        <input
+            type="password"
+            id="confirm"
+            placeholder="Confirm Password">
+
+        <button onclick="resetPassword()">
+
+            Reset Password
+
+        </button>
+
+        <br><br>
+
+        <p id="message"></p>
+
+        <br>
+
+        <a href="login.html">
+
+            ← Back to Login
+
+        </a>
+
+    </div>
+
+    <script>
+
+        const API = "http://127.0.0.1:5000";
+
+        // ==========================
+        // Show Spinner
+        // ==========================
+
+        function showSpinner() {
+
+            document.getElementById("spinner").style.display = "flex";
+
+        }
+
+        // ==========================
+        // Hide Spinner
+        // ==========================
+
+        function hideSpinner() {
+
+            document.getElementById("spinner").style.display = "none";
+
+        }
+
+        // ==========================
+        // Reset Password
+        // ==========================
+
+        async function resetPassword() {
+
+            const email = document.getElementById("email").value.trim();
+
+            const password = document.getElementById("password").value;
+
+            const confirm = document.getElementById("confirm").value;
+
+            const msg = document.getElementById("message");
+
+            msg.innerHTML = "";
+
+            if (email === "" || password === "" || confirm === "") {
+
+                msg.style.color = "red";
+                msg.innerHTML = "Please fill all fields.";
+
+                return;
+
+            }
+
+            if (password !== confirm) {
+
+                msg.style.color = "red";
+                msg.innerHTML = "Passwords do not match.";
+
+                return;
+
+            }
+
+            try {
+
+                showSpinner();
+
+                const response = await fetch(
+
+                    API + "/forgot-password",
+
+                    {
+
+                        method: "POST",
+
+                        headers: {
+
+                            "Content-Type": "application/json"
+
+                        },
+
+                        body: JSON.stringify({
+
+                            email: email,
+
+                            password: password
+
+                        })
+
+                    }
+
+                );
+
+                const data = await response.json();
+
+                hideSpinner();
+
+                msg.style.color = data.success ? "green" : "red";
+
+                msg.innerHTML = data.message;
+
+                if (data.success) {
+
+                    setTimeout(() => {
+
+                        window.location.href = "login.html";
+
+                    }, 1500);
+
+                }
+
+            }
+
+            catch (error) {
+
+                hideSpinner();
+
+                console.error(error);
+
+                msg.style.color = "red";
+
+                msg.innerHTML = "Unable to connect to server.";
+
+            }
+
+        }
+
+    </script>
+
+    <script>
+
+        fetch("components/navbar.html")
+
+            .then(response => response.text())
+
+            .then(data => {
+
+                document.getElementById("navbar").innerHTML = data;
+
+            });
+
+    </script>
+
+<script src="js/toast.js"></script>
+<script src="js/loading.js"></script>
+</body>
+
+</html>

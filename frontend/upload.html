@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Upload PDF | AI Book Assistant</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/upload.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/loading.css">
+    <link rel="stylesheet" href="css/toast.css">
+
+</head>
+
+<body>
+
+<div id="navbar"></div>
+
+<div class="container">
+
+    <h1>📚 AI Book Assistant</h1>
+
+    <h2>Upload PDF</h2>
+
+    <p>
+        Upload your PDF to enable:
+    </p>
+
+    <ul style="text-align:left;display:inline-block;">
+        <li>📄 Read PDF</li>
+        <li>📝 Generate Summary</li>
+        <li>🤖 Chat with PDF (RAG)</li>
+        <li>🖍 Notes & Highlights</li>
+        <li>📈 Reading Progress</li>
+    </ul>
+
+    <br><br>
+
+    <input
+        type="file"
+        id="pdfFile"
+        accept=".pdf">
+
+    <br><br>
+
+    <button  id="uploadButton" onclick="uploadPDF()">
+        📤 Upload PDF
+    </button>
+
+    <br><br>
+
+    <div
+        id="loading"
+        style="display:none;font-weight:bold;color:#0066cc;">
+
+        ⏳ Uploading PDF...
+        <br>
+        Please wait...
+
+    </div>
+
+    <br>
+
+    <div id="uploadStatus"></div>
+
+    <br>
+
+    <div id="pdfInfo"></div>
+
+    <br><br>
+
+    <button
+        onclick="window.location.href='dashboard.html'">
+
+        🏠 Dashboard
+
+    </button>
+
+</div>
+
+<script src="js/upload.js"></script>
+<script src="js/loading.js"></script>
+<script src="js/toast.js"></script>
+
+</body>
+</html>

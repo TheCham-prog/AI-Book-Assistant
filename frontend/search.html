@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Search Books | AI Book Assistant</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/search.css">
+    <link rel="stylesheet" href="css/loading.css">
+    <link rel="stylesheet" href="css/toast.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- ================= Sidebar ================= -->
+
+    <aside class="sidebar">
+
+        <h2>📚 AI Book Assistant</h2>
+
+        <a href="dashboard.html">🏠 Dashboard</a>
+
+        <a href="search.html" class="active">🔍 Search Books</a>
+
+        <a href="upload.html">📤 Upload PDF</a>
+
+        <a href="summary.html">📖 AI Summary</a>
+
+        <a href="chat.html">🤖 Chat with AI</a>
+
+        <a href="notes.html">📝 Notes</a>
+
+        <a href="highlight.html">🖍 Highlights</a>
+
+        <a href="reading.html">📖 Reading Progress</a>
+
+        <a href="history.html">🕒 History</a>
+
+        <a href="favourites.html">⭐ Favourites</a>
+
+        <a href="profile.html">👤 Profile</a>
+
+        <a href="settings.html">⚙ Settings</a>
+
+        <a href="login.html" class="logout">🚪 Logout</a>
+
+    </aside>
+
+    <!-- ================= Main Content ================= -->
+
+    <main class="main-content">
+
+        <h1>🔍 Search Books</h1>
+
+        <p class="subtitle">
+
+            Search millions of books using Google Books API and Open Library.
+
+        </p>
+
+        <!-- ================= Search Card ================= -->
+
+        <div class="card">
+
+            <h2>Search Library</h2>
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="search"
+                    placeholder="Search by title, author, ISBN...">
+
+                <button onclick="searchBook()">
+
+                    🔍 Search
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- ================= Loading ================= -->
+
+        <div
+            id="loading"
+            style="display:none;text-align:center;margin:30px;">
+
+            <h3>Searching Books...</h3>
+
+        </div>
+
+        <!-- ================= Results ================= -->
+
+        <div
+            id="results"
+            class="results-grid">
+
+        </div>
+
+        <!-- ================= Pagination ================= -->
+
+        <div
+            id="pagination"
+            style="text-align:center;margin-top:40px;">
+
+            <button
+                id="prevBtn"
+                onclick="previousPage()">
+
+                ◀ Previous
+
+            </button>
+
+            &nbsp;
+
+            <button
+                id="nextBtn"
+                onclick="nextPage()">
+
+                Next ▶
+
+            </button>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/search.js"></script>
+<script src="js/loading.js"></script>
+<script src="js/toast.js"></script>
+
+</body>
+
+</html>

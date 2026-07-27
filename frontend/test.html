@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chat API Test</title>
+</head>
+<body>
+
+<h2>AI Book Assistant</h2>
+
+<input
+    type="text"
+    id="question"
+    placeholder="Ask something..."
+    size="50">
+
+<button onclick="sendQuestion()">
+    Ask
+</button>
+
+<pre id="result"></pre>
+
+<script>
+
+async function sendQuestion() {
+
+    const question = document.getElementById("question").value;
+
+    const response = await fetch(
+        "http://127.0.0.1:5000/chat",
+        {
+            method: "POST",
+
+            headers: {
+                "Content-Type": "application/json"
+            },
+
+            body: JSON.stringify({
+                question: question
+            })
+        }
+    );
+
+    const data = await response.json();
+
+    document.getElementById("result").innerText =
+        JSON.stringify(data, null, 4);
+}
+
+</script>
+
+</body>
+</html>

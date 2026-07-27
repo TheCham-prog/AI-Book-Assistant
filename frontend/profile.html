@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile | AI Book Assistant</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/profile.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/loading.css">
+    <link rel="stylesheet" href="css/toast.css">
+
+</head>
+
+<body>
+
+<div id="navbar"></div>
+<div class="container">
+
+    <h1>👤 My Profile</h1>
+
+    <!-- ========================= -->
+    <!-- Profile Card -->
+    <!-- ========================= -->
+
+    <div class="card">
+
+        <div class="profile-image-box">
+
+            <img
+                id="profileImage"
+                src="http://127.0.0.1:5000/uploads/profile/default.png"
+                alt="Profile Image">
+
+            <br><br>
+
+            <input
+                type="file"
+                id="imageFile"
+                accept=".png,.jpg,.jpeg">
+
+            <br><br>
+
+            <button
+                id="uploadBtn"
+                onclick="uploadProfilePicture()">
+
+                Upload Picture
+
+            </button>
+
+        </div>
+
+        <hr>
+
+        <h2 id="name">Loading...</h2>
+
+        <p>
+
+            <strong>Email :</strong>
+
+            <span id="email">Loading...</span>
+
+        </p>
+
+        <p>
+
+            <strong>Joined :</strong>
+
+            <span id="joined">Loading...</span>
+
+        </p>
+
+    </div>
+
+    <br>
+
+    <!-- ========================= -->
+    <!-- Dashboard Statistics -->
+    <!-- ========================= -->
+
+    <div class="card">
+
+        <h2>📊 Reading Statistics</h2>
+
+        <table class="stats-table">
+
+            <tr>
+
+                <td>📚 Favourite Books</td>
+
+                <td id="books">0</td>
+
+            </tr>
+
+            <tr>
+
+                <td>📄 Uploaded PDFs</td>
+
+                <td id="pdfs">0</td>
+
+            </tr>
+
+            <tr>
+
+                <td>⭐ Favourites</td>
+
+                <td id="favourites">0</td>
+
+            </tr>
+
+            <tr>
+
+                <td>📝 Notes</td>
+
+                <td id="notes">0</td>
+
+            </tr>
+
+            <tr>
+
+                <td>🖍 Highlights</td>
+
+                <td id="highlights">0</td>
+
+            </tr>
+
+            <tr>
+
+                <td>🧩 PDF Chunks</td>
+
+                <td id="chunks">0</td>
+
+            </tr>
+
+        </table>
+
+    </div>
+
+    <br>
+
+    <!-- ========================= -->
+    <!-- Account -->
+    <!-- ========================= -->
+
+    <div class="card">
+
+        <h2>⚙ Account</h2>
+
+        <button onclick="editProfile()">
+            Edit Profile
+        </button>
+
+        <button onclick="changePassword()">
+            Change Password
+        </button>
+
+        <button onclick="window.location.href='settings.html'">
+            Settings
+        </button>
+
+        <button onclick="window.location.href='dashboard.html'">
+            Dashboard
+        </button>
+
+        <button
+            class="logout-btn"
+            onclick="logout()">
+
+            Logout
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="js/profile.js"></script>
+<script src="js/loading.js"></script>
+<script src="js/toast.js"></script>
+
+</body>
+
+</html>

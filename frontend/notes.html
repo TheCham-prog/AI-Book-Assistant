@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>PDF Notes</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/loading.css">
+    <link rel="stylesheet" href="css/toast.css">
+
+</head>
+
+<body>
+
+<div id="navbar"></div>
+<div class="container">
+
+    <h1>📝 PDF Notes</h1>
+
+    <hr>
+
+    <input
+        type="number"
+        id="pdfId"
+        placeholder="PDF ID">
+
+    <br><br>
+
+    <input
+        type="number"
+        id="pageNumber"
+        placeholder="Page Number">
+
+    <br><br>
+
+    <textarea
+        id="note"
+        rows="6"
+        placeholder="Write your note here..."></textarea>
+
+    <br><br>
+
+    <button onclick="addNote()">
+        Add Note
+    </button>
+
+    <button onclick="loadNotes()">
+        View Notes
+    </button>
+
+    <hr>
+
+    <h2>Your Notes</h2>
+
+    <div id="notesContainer">
+
+        No notes available.
+
+    </div>
+
+</div>
+
+<script src="js/notes.js"></script>
+<script src="js/loading.js"></script>
+<script src="js/toast.js"></script>
+
+</body>
+
+</html>

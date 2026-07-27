@@ -1,0 +1,143 @@
+<nav class="navbar">
+
+    <div class="logo">
+
+        <a href="dashboard.html">
+
+            📚 AI Book Assistant
+
+        </a>
+
+    </div>
+
+    <button class="menu-btn" onclick="toggleMenu()">
+
+        ☰
+
+    </button>
+
+    <ul id="navMenu">
+
+        <li>
+
+            <a href="dashboard.html">
+
+                🏠 Dashboard
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="search.html">
+
+                🔍 Search Books
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="upload.html">
+
+                📄 Upload PDF
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="summary.html">
+
+                🤖 AI Summary
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="chat.html">
+
+                💬 Chat
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="notes.html">
+
+                📝 Notes
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="highlights.html">
+
+                🖍 Highlights
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="reading.html">
+
+                📖 Reading
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="profile.html">
+
+                👤 Profile
+
+            </a>
+
+        </li>
+
+        <li>
+
+            <a href="#" onclick="logout()">
+
+                🚪 Logout
+
+            </a>
+
+        </li>
+
+    </ul>
+
+</nav>
+
+<script>
+
+function toggleMenu(){
+
+    const menu = document.getElementById("navMenu");
+
+    menu.classList.toggle("show");
+
+}
+
+function logout(){
+
+    localStorage.clear();
+
+    window.location.href = "login.html";
+
+}
+
+</script>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Reading Progress</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/loading.css">
+    <link rel="stylesheet" href="css/toast.css">
+
+</head>
+
+<body>
+
+    <div id="navbar"></div>
+
+    <div class="container">
+
+        <h1>📖 Reading Progress</h1>
+
+        <hr>
+
+        <label for="pdfId">
+            PDF ID
+        </label>
+
+        <input
+            type="number"
+            id="pdfId"
+            placeholder="Enter PDF ID">
+
+        <br><br>
+
+        <label for="currentPage">
+            Current Page
+        </label>
+
+        <input
+            type="number"
+            id="currentPage"
+            placeholder="Enter Current Page">
+
+        <br><br>
+
+        <label for="totalPages">
+            Total Pages
+        </label>
+
+        <input
+            type="number"
+            id="totalPages"
+            placeholder="Enter Total Pages">
+
+        <br><br>
+
+        <button onclick="saveProgress()">
+            💾 Save Progress
+        </button>
+
+        <button onclick="loadProgress()">
+            📚 Resume Reading
+        </button>
+
+        <hr>
+
+        <div id="result">
+
+            <h3>No Reading Progress Yet</h3>
+
+        </div>
+
+    </div>
+
+    <script src="js/reading_progress.js"></script>
+    <script src="js/loading.js"></script>
+    <script src="js/toast.js"></script>
+
+</body>
+
+</html>

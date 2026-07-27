@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI Book Summarizer</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/summary.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/loading.css">
+    <link rel="stylesheet" href="css/toast.css">
+
+</head>
+
+<body>
+
+<div id="navbar"></div>
+<div class="container">
+
+    <h1>📚 AI Book Assistant</h1>
+
+    <h2>AI Book Summarizer</h2>
+
+    <br>
+
+    <div class="button-group">
+
+        <button onclick="summarizeBook()">
+
+            📖 Book Summary
+
+        </button>
+
+        <button onclick="pageSummary()">
+
+            📄 Page Summary
+
+        </button>
+
+        <button onclick="chapterSummary()">
+
+            📚 Chapter Summary
+
+        </button>
+
+    </div>
+
+    <br><br>
+
+    <div
+        id="summary"
+        style="
+            min-height:300px;
+            border:1px solid #ddd;
+            border-radius:10px;
+            padding:20px;
+            background:#ffffff;
+            white-space:pre-wrap;
+            overflow-y:auto;
+            max-height:500px;
+        ">
+
+        Summary will appear here...
+
+    </div>
+
+    <br><br>
+
+    <button
+        onclick="window.location.href='dashboard.html'">
+
+        ← Back to Dashboard
+
+    </button>
+
+</div>
+
+<script src="js/summarize.js"></script>
+<script src="js/loading.js"></script>
+<script src="js/toast.js"></script>
+
+</body>
+
+</html>

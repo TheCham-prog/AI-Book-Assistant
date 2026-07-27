@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI Book Assistant Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/loading.css">
+    <link rel="stylesheet" href="css/toast.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- ================= Sidebar ================= -->
+
+    <aside class="sidebar">
+
+        <h2>📚 AI Book Assistant</h2>
+
+        <a href="dashboard.html" class="active">🏠 Dashboard</a>
+        <a href="search.html">🔍 Search Books</a>
+        <a href="upload.html">📤 Upload PDF</a>
+        <a href="summary.html">📖 AI Summary</a>
+        <a href="chat.html">🤖 Chat with AI</a>
+        <a href="notes.html">📝 Notes</a>
+        <a href="highlight.html">🖍 Highlights</a>
+        <a href="reading.html">📖 Reading Progress</a>
+        <a href="history.html">🕒 History</a>
+        <a href="favourites.html">⭐ Favourites</a>
+        <a href="profile.html">👤 Profile</a>
+        <a href="settings.html">⚙ Settings</a>
+        <a href="login.html" class="logout">🚪 Logout</a>
+
+    </aside>
+
+    <!-- ================= Main ================= -->
+
+    <main class="main-content">
+
+        <h1>Welcome 👋</h1>
+
+        <p class="subtitle">
+
+            Manage your books, PDFs and AI features from one place.
+
+        </p>
+
+        <!-- ================= Dashboard Cards ================= -->
+
+        <div class="dashboard-grid">
+
+            <div class="dashboard-card"
+                 onclick="location.href='search.html'">
+
+                <div class="icon">🔍</div>
+
+                <h3>Search Books</h3>
+
+                <p>Search millions of books using Google Books API.</p>
+
+            </div>
+
+            <div class="dashboard-card"
+                 onclick="location.href='upload.html'">
+
+                <div class="icon">📤</div>
+
+                <h3>Upload PDF</h3>
+
+                <p>Upload books and build AI searchable knowledge.</p>
+
+            </div>
+
+            <div class="dashboard-card"
+                 onclick="location.href='summary.html'">
+
+                <div class="icon">📖</div>
+
+                <h3>AI Summary</h3>
+
+                <p>Generate Book, Chapter and Page summaries.</p>
+
+            </div>
+
+            <div class="dashboard-card"
+                 onclick="location.href='chat.html'">
+
+                <div class="icon">🤖</div>
+
+                <h3>Chat with PDF</h3>
+
+                <p>Ask questions using RAG and AI.</p>
+
+            </div>
+
+            <div class="dashboard-card"
+                 onclick="location.href='notes.html'">
+
+                <div class="icon">📝</div>
+
+                <h3>Notes</h3>
+
+                <p>Create personal notes while reading.</p>
+
+            </div>
+
+            <div class="dashboard-card"
+                 onclick="location.href='highlight.html'">
+
+                <div class="icon">🖍</div>
+
+                <h3>Highlights</h3>
+
+                <p>Highlight important text from PDFs.</p>
+
+            </div>
+
+            <div class="dashboard-card"
+                 onclick="location.href='reading.html'">
+
+                <div class="icon">📚</div>
+
+                <h3>Reading Progress</h3>
+
+                <p>Resume exactly where you stopped reading.</p>
+
+            </div>
+
+            <div class="dashboard-card"
+                 onclick="location.href='history.html'">
+
+                <div class="icon">🕒</div>
+
+                <h3>History</h3>
+
+                <p>View all recent AI activities.</p>
+
+            </div>
+
+            <div class="dashboard-card"
+                 onclick="location.href='favourites.html'">
+
+                <div class="icon">⭐</div>
+
+                <h3>Favourites</h3>
+
+                <p>Save books for quick access.</p>
+
+            </div>
+
+            <div class="dashboard-card"
+                 onclick="location.href='profile.html'">
+
+                <div class="icon">👤</div>
+
+                <h3>Profile</h3>
+
+                <p>Manage your account and dashboard statistics.</p>
+
+            </div>
+
+            <div class="dashboard-card"
+                 onclick="location.href='settings.html'">
+
+                <div class="icon">⚙</div>
+
+                <h3>Settings</h3>
+
+                <p>Customize your AI Book Assistant.</p>
+
+            </div>
+
+            <div class="dashboard-card logout-card"
+                 onclick="location.href='login.html'">
+
+                <div class="icon">🚪</div>
+
+                <h3>Logout</h3>
+
+                <p>Exit your account safely.</p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+<script src="js/loading.js"></script>
+<script src="js/toast.js"></script>
+
+</body>
+</html>

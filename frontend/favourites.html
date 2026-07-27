@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Favourite Books</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/loading.css">
+    <link rel="stylesheet" href="css/toast.css">
+
+</head>
+
+<body>
+
+<div id="navbar"></div>
+
+<div class="container">
+
+    <h1>❤️ Favourite Books</h1>
+
+    <hr>
+
+    <h2>Add Favourite</h2>
+
+    <input
+        type="text"
+        id="bookId"
+        placeholder="Book ID">
+
+    <input
+        type="text"
+        id="title"
+        placeholder="Book Title">
+
+    <input
+        type="text"
+        id="authors"
+        placeholder="Authors">
+
+    <input
+        type="text"
+        id="thumbnail"
+        placeholder="Thumbnail URL">
+
+    <button onclick="addFavourite()">
+
+        ❤️ Add Favourite
+
+    </button>
+
+    <hr>
+
+    <button onclick="loadFavourites()">
+
+        📚 Load Favourite Books
+
+    </button>
+
+    <hr>
+
+    <div id="result">
+
+        No favourites yet.
+
+    </div>
+
+</div>
+
+<script src="js/favourites.js"></script>
+<script src="js/loading.js"></script>
+<script src="js/toast.js"></script>
+
+</body>
+
+</html>
