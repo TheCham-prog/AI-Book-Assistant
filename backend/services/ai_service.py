@@ -1,69 +1,36 @@
 from services.gemini_service import ask_gemini
-from services.ollama_service import ask_ollama
 from services.huggingface_service import ask_huggingface
-
-from utils.helpers import format_ai_response
+from services.ollama_service import ask_ollama
 
 
 def ask_ai(prompt):
+    """
+    AI Priority
 
-    # ---------------- Gemini ----------------
+    1. Gemini
+    2. HuggingFace
+    3. Ollama
+    """
 
     try:
-
-        print("Trying Gemini...")
-
-        answer = ask_gemini(prompt)
-
-        return format_ai_response(
-            "Gemini",
-            answer
-        )
+        return ask_gemini(prompt)
 
     except Exception as e:
 
-        print("Gemini Failed:", e)
-
-    # ---------------- Ollama ----------------
+        print("Gemini failed:", e)
 
     try:
-
-        print("Trying Ollama...")
-
-        answer = ask_ollama(prompt)
-
-        return format_ai_response(
-            "Ollama",
-            answer
-        )
+        return ask_huggingface(prompt)
 
     except Exception as e:
 
-        print("Ollama Failed:", e)
-
-    # ---------------- Hugging Face ----------------
+        print("HuggingFace failed:", e)
 
     try:
-
-        print("Trying Hugging Face...")
-
-        answer = ask_huggingface(prompt)
-
-        return format_ai_response(
-            "Hugging Face",
-            answer
-        )
+        return ask_ollama(prompt)
 
     except Exception as e:
 
-        print("Hugging Face Failed:", e)
+        print("Ollama failed:", e)
 
-    return {
-
-        "provider": "None",
-
-        "answer": "All AI providers failed.",
-
-        "timestamp": ""
-
-    }
+    return "All AI providers are unavailable."
