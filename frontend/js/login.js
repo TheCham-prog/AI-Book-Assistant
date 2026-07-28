@@ -1,6 +1,6 @@
 console.log("login.js loaded");
 
-const API = "http://127.0.0.1:5000";
+const API = "https://ai-book-assistant-production.up.railway.app";
 
 // ======================================
 // Login
